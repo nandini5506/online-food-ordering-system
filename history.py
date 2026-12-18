@@ -1,8 +1,8 @@
 import streamlit as st
 import sqlite3
-
+# Meaning: bring in the website tool and the database tool.
+# Why: sqlite3 saves data in one small file and comes with Python.
 def show_history():
-
     st.header("📋 Order History")
 
     connection = sqlite3.connect("food.db")
